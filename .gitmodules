@@ -1,0 +1,12 @@
+[submodule "onboard"]
+	path = onboard
+	url = https://github.com/ZhangStudyLife/microduck-zero3w.git
+	branch = main
+[submodule "cad"]
+	path = cad
+	url = https://github.com/ZhangStudyLife/microduck-s288-cad.git
+	branch = main
+[submodule "pcb"]
+	path = pcb
+	url = https://github.com/ZhangStudyLife/microduck-s288-pcb.git
+	branch = main
